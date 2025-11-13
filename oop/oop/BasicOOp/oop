@@ -1,0 +1,67 @@
+# Создай три класса:
+class Product:
+   def __init__(self,name,price,quantity):
+       self.name = name
+       self.price = price
+       self.quantity = quantity
+    
+def buy(self,amount):
+       if amount > self.quantity:
+           print(f"Недостаточно{self.name}")
+           return False
+       self.quantity -= amount
+       print(f"Покупка {amount} шт {self.name} оформить ")
+       return True
+   
+def info(self):
+       print(f"{self.name} - {self.price}сом,осталось: {self.quantity}")
+
+class User:
+     def __init__(self,name,balance):
+          self.name = name
+          self.balance = balance 
+
+     def buy_product(self,product,amount):
+          total=product*amount
+          if total>self.balance:
+               print("Недостаточно средств")
+               return
+          if not product.buy(amount):
+               return
+          self.balance -= total
+          print(f"{self.name} купил {amount} шт за {total}")
+
+     def info(self):
+          print(f"Покупатель: {self.name},Баланс: {self.balance}")
+
+class User:
+     def __init__(self,name):
+          
+        def add_product(self,product):
+             self
+          print(f"Товар {Product.name} добавлен в магазин")
+        
+        def show_products(self)
+
+
+
+
+
+# . name-название товара,price-цена,guantity-количество на складе
+# Методы
+# . buy(amount) - уменьшает количество товара,если хватает на складе
+# . info() - выводит информацию о товара
+# clasa User
+# . name-имя покупателя,balance-деньги нв счёте
+# Методы
+# . buy_product(product,amout) - пытается купить товар,если хватает денег и товара
+# . info - "Показыввает баланс"
+# class store
+# храниит список товаров
+# методы:
+# add_product(Product)-
+
+
+
+
+
