@@ -1,6 +1,6 @@
 class Tour:
     def __init__(self, id, price, days):
-        self.__id = id #frayana manasoa
+        self.__id = id 
         self.__price = price
         self._is_booked = False
         self._client = None
